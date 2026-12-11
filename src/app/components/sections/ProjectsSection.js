@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useLayoutEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 
 import SectionHeading from "@/app/components/common/SectionHeading";
@@ -276,6 +276,20 @@ function ProjectList({
     hasHidden,
     onShowMore,
 }) {
+    /*
+     * Lenis 1.3.26 debounces its automatic ResizeObserver measurement.
+     * Refresh its document limit after this list commits a new project count.
+     * Keeping this effect inside the list also handles AnimatePresence's
+     * delayed mount when a category changes.
+     */
+    useLayoutEffect(() => {
+        const lenis = window.lenis;
+
+        if (typeof lenis?.resize === "function") {
+            lenis.resize();
+        }
+    }, [projects.length]);
+
     if (projects.length === 0) {
         return (
             <div className="py-16 text-center">
