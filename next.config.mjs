@@ -56,6 +56,8 @@ const nextConfig = {
 
     experimental: {
         optimizePackageImports: ["lucide-react"],
+        /* Recorded by the Next.js agent-driven security upgrade. */
+        agentUpgrade: "security",
     },
 };
 
