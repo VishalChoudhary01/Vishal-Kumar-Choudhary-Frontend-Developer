@@ -59,7 +59,7 @@ export const projects = [
 
     links: {
         live: "https://class-fuse.vercel.app/",
-        github: "https://github.com/VishalChoudhary01/classFuse",
+       
     },
 
     presentation: {
@@ -253,28 +253,42 @@ export const projects = [
         },
 
         showcase: [
-            {
-                type: "image",
-                src: "/projects/classfuse/gallery/feature.webp",
-                alt: "ClassFuse landing page demonstrating the transformation from cluttered Tailwind CSS utilities to an organized className format.",
-                caption:
-                    "The formatting problem and how ClassFuse makes Tailwind utility classes easier to read.",
-            },
-            {
-                type: "image",
-                src: "/projects/classfuse/gallery/classfuse_tool.webp",
-                alt: "ClassFuse formatter workspace showing component source input and formatted React code output.",
-                caption:
-                    "A component-first workspace for formatting complete React source.",
-            },
-            {
-                type: "image",
-                src: "/projects/classfuse/gallery/duplication indication and easy to clean double click.webp",
-                alt: "ClassFuse editor showing duplicate Tailwind utility indication and the formatting cleanup workflow.",
-                caption:
-                    "Identify duplicate utilities and clean up supported Tailwind class values.",
-            },
-        ],
+           {
+    type: "image",
+    src: "/projects/classfuse/gallery/howitswork.webp",
+    alt: "ClassFuse how-it-works section illustrating the step-by-step workflow for formatting React components and organizing Tailwind CSS classes.",
+    caption:
+        "How it works — a simple workflow for transforming cluttered utility classes into clean, readable code.",
+},
+    {
+        type: "image",
+        src: "/projects/classfuse/gallery/classfuse-tool.webp",
+        alt: "ClassFuse landing page introducing the Tailwind CSS formatting tool and its code readability benefits.",
+        caption:
+            "ClassFuse — making complex Tailwind utility classes cleaner and easier to read.",
+    },
+    {
+        type: "image",
+        src: "/projects/classfuse/gallery/JSX_component_cleaned_up.webp",
+        alt: "ClassFuse formatting workspace displaying a React JSX component with its cleaned and organized Tailwind CSS classes.",
+        caption:
+            "JSX formatting — transforming complete React components into readable, consistent code.",
+    },
+    {
+        type: "image",
+        src: "/projects/classfuse/gallery/TSX_component_cleaned_up.webp",
+        alt: "ClassFuse editor displaying a formatted TypeScript React component with organized Tailwind CSS utilities.",
+        caption:
+            "TSX formatting — bringing the same structured formatting experience to TypeScript components.",
+    },
+    {
+        type: "image",
+        src: "/projects/classfuse/gallery/preserve_Component_history_saved.webp",
+        alt: "ClassFuse workspace showing a previously formatted React component preserved in saved formatting history.",
+        caption:
+            "Saved history — keeping previous formatting sessions accessible for later reference.",
+    },
+],
 
         reflection: {
             statement:
@@ -1188,4 +1202,482 @@ export const projects = [
             },
         },
     },
+{
+    id: "devlopme",
+    number: "05",
+    name: "DEVLOP.ME",
+    slug: "devlopme",
+    category: "portfolio",
+    categoryLabel: "Portfolio Website",
+
+    description:
+        "An interactive developer portfolio built with React and Vite, translating a desktop Figma design into a complete responsive experience with independently designed mobile and tablet layouts, original animations, and interactive experiences.",
+
+    role: "Frontend Developer",
+    year: "2026",
+
+    technologies: [
+        "React",
+        "Vite",
+        "JavaScript",
+        "Tailwind CSS 4",
+        "Motion",
+        "Matter.js",
+        "Lenis",
+        "Oxlint",
+    ],
+
+    contribution:
+        "Developed the portfolio from a supplied desktop Figma design, independently designing tablet and mobile layouts without additional design references. Conceptualized and implemented original animations and interactions using Motion and Matter.js. Built reusable React components, a centralized Tailwind CSS design system, and responsive experiences across all screen sizes.",
+
+    features: [
+        "Desktop implementation from the supplied Figma design",
+        "Independently designed tablet and mobile layouts",
+        "Original animation concepts and custom interactions",
+        "Custom brand mark, favicon, and animated initial loader",
+        "Reusable React components and responsive layouts",
+        "Motion-powered hero and viewport-triggered reveals",
+        "Interactive skills carousel with touch and keyboard controls",
+        "Matter.js-powered physics-based technology badges",
+        "Animated work process cards with interactive tilt",
+        "Desktop scroll progress and navigation",
+        "Mobile section-aware reading progress",
+        "Lenis smooth scrolling and animated navigation",
+        "Perspective-based footer animation",
+        "Centralized Tailwind CSS design tokens",
+        "Reduced-motion support",
+    ],
+
+    media: {
+        type: "image",
+        src: "/projects/develop-me/develop-me.webp",
+        alt: "DEVLOP.ME interactive developer portfolio",
+    },
+
+    links: {
+        live: "https://develop-dmmbdle3c-vishal-kumar-choudharys-projects.vercel.app/#home",
+        github: "https://github.com/VishalChoudhary01/Develop-Me",
+        figma: "https://www.figma.com/design/YqKvEpy8qVD9uYgaXKhwVa/Portfolio--Copy-?node-id=73-446&t=6QtX70n9MVcfQXOM-1",
+    },
+
+    presentation: {
+        mode: "product",
+        variant: "interface",
+        emphasis: "interface",
+        density: "comfortable",
+    },
+
+    motion: {
+        entrance: "productReveal",
+        media: "mediaReveal",
+        hover: "mediaScale",
+        scroll: "softDepth",
+    },
+
+    status: "published",
+    order: 5,
+    featured: true,
+
+    content: {
+        context: true,
+        approach: true,
+        design: true,
+        engineering: true,
+        motion: true,
+        responsive: true,
+        showcase: true,
+        reflection: true,
+    },
+
+    story: {
+        context: {
+            statement:
+                "A personal portfolio showcasing responsive design and original interactions.",
+
+            body: [
+                "DEVLOP.ME is a developer portfolio built from a supplied desktop Figma design. I independently designed the tablet and mobile layouts without additional Figma references.",
+
+                "I also conceptualized and developed the animations and interactions, bringing the experience to life through Motion, Matter.js, and Lenis.",
+            ],
+        },
+
+        approach: [
+            {
+                title: "Desktop Figma implementation",
+                body:
+                    "Translated the supplied desktop design into a functional React experience, maintaining its visual hierarchy, typography, spacing, and composition.",
+            },
+            {
+                title: "Independent responsive design",
+                body:
+                    "Designed and implemented tablet and mobile layouts independently without Figma references, adapting typography, spacing, section composition, and interactions for smaller screens.",
+            },
+            {
+                title: "Original motion and interactions",
+                body:
+                    "Developed animation concepts through my own creative thinking, implementing custom reveals, spring transitions, physics-based interactions, and scroll animations.",
+            },
+            {
+                title: "Reusable frontend system",
+                body:
+                    "Built modular React components and centralized Tailwind CSS 4 tokens for consistent styling, typography, and responsive layouts.",
+            },
+        ],
+
+        design: {
+            statement:
+                "A bold visual identity extended through independent responsive design and motion.",
+
+            body:
+                "The desktop Figma design established the visual direction. I independently adapted it for tablet and mobile while maintaining its identity. The visual system combines expressive typography, black and off-white surfaces, electric-lime accents, and consistent design tokens.",
+        },
+
+        engineering: [
+            {
+                title: "React + Vite",
+                body:
+                    "Built a modular frontend using React 19, Vite 8, and JavaScript, organizing reusable components, layouts, sections, and content constants.",
+            },
+            {
+                title: "Tailwind CSS 4",
+                body:
+                    "Created a centralized design system for colors, typography, spacing, and responsive styling using custom theme tokens.",
+            },
+            {
+                title: "Motion interactions",
+                body:
+                    "Implemented original animation concepts through viewport reveals, spring transitions, card tilt, and scroll-based interactions.",
+            },
+            {
+                title: "Matter.js physics",
+                body:
+                    "Created an interactive technology badge composition with physics-based movement, collisions, and realistic settling.",
+            },
+            {
+                title: "Lenis scrolling",
+                body:
+                    "Integrated smooth scrolling with desktop progress navigation and a section-aware mobile reading indicator.",
+            },
+            {
+                title: "Responsive implementation",
+                body:
+                    "Independently adapted the desktop design for tablet and mobile, refining layouts, typography, carousel behavior, and touch interactions.",
+            },
+        ],
+
+        motion: {
+            statement:
+                "Original motion makes the experience feel alive and interactive.",
+
+            body:
+                "Animation concepts were independently explored and implemented rather than supplied in the Figma design. Motion powers the hero reveal, viewport-triggered highlights, carousel transitions, card interactions, and reading progress. Matter.js handles physics-based badge interactions, while Lenis supports smooth scrolling and Motion drives the footer's perspective-based entrance.",
+        },
+
+        responsive: {
+            desktop:
+                "Implemented the supplied desktop Figma design, preserving its visual composition, typography, and layout while adding original interactions.",
+
+            tablet:
+                "Independently designed the tablet layout without Figma references, adapting spacing, typography, carousel geometry, and section composition.",
+
+            mobile:
+                "Independently designed the mobile experience with responsive typography, compact navigation, touch-friendly controls, and section-aware reading progress.",
+        },
+
+        showcase: [
+            {
+                type: "image",
+                src: "/projects/develop-me/develop-me.webp",
+                alt: "DEVLOP.ME portfolio desktop overview",
+                caption:
+                    "DEVLOP.ME — responsive design with original motion and interactions.",
+            },
+            {
+                type: "image",
+                src: "/projects/develop-me/gallery/physic-based-pilled.webp",
+                alt: "DEVLOP.ME Physics-based Pilled Elements",
+                caption:
+                    "DEVLOP.ME — responsive design with original motion and interactions.",
+            },
+            {
+                type: "image",
+                src: "/projects/develop-me/gallery/reveal-footer.webp",
+                alt: "DEVLOP.ME Revealing Footer with Perspective-based Animation",
+                caption:
+                    "DEVLOP.ME — responsive design with original motion and interactions.",
+            },
+           
+        ],
+
+        reflection: {
+            statement:
+                "Extending a desktop design into a complete responsive experience.",
+
+            worked: [
+                "Translated the supplied Figma design into a functional React experience.",
+                "Designed tablet and mobile layouts independently without Figma references.",
+                "Created original animation concepts and custom interactions.",
+                "Used Matter.js to introduce distinctive physics-based interactions.",
+                "Built reusable components and centralized design tokens.",
+                "Refined responsive layouts and interaction behavior across devices.",
+            ],
+
+            improve:
+                "Future improvements include integrating real contact form delivery, replacing placeholder content and contact details, expanding responsive project showcases, and further optimizing animation performance.",
+        },
+    },
+},
+{
+    id: "ramayana-journey",
+    number: "06",
+    name: "RAMAYANA JOURNEY MAP",
+    slug: "ramayana-journey-map",
+    category: "interactive-experience",
+    categoryLabel: "Interactive Map Experience",
+
+    description:
+        "An interactive geographical journey through the Ramayana, connecting 41 story locations across 13 chapters with animated map routes, bilingual storytelling, and natural voice narration.",
+
+    role: "Frontend Developer",
+    year: "2026",
+
+    technologies: [
+        "React 19",
+        "Vite 8",
+        "JavaScript",
+        "Tailwind CSS 4",
+        "Motion",
+        "MapLibre GL JS",
+        "Three.js",
+        "Lucide React",
+        "Python",
+        "edge-tts",
+        "Oxlint",
+    ],
+
+    contribution:
+        "Developed an interactive Ramayana journey using React, MapLibre GL, and Three.js. Built custom geographical route layers, synchronized animated journey trails, and a chronological storytelling experience spanning 41 locations and 13 chapters. Implemented bilingual English and Hindi content, pre-generated neural voice narration, and ambient audio playback. Structured geographical data to distinguish traditional associations, approximate references, and identifiable present-day locations.",
+
+    features: [
+        "Interactive geographical map powered by MapLibre GL",
+        "41 story locations organized across 13 chapters",
+        "Custom geographical route rendering with MapLibre layers",
+        "Three.js-powered animated route trails and glowing journey particles",
+        "Multiple journey paths for Shri Ram, Hanuman, Sita, and Lava–Kusha",
+        "Animated map camera transitions between story locations",
+        "Custom location markers, labels, and overlapping marker groups",
+        "Geographical context and location identification confidence notes",
+        "Ram Setu / Adam's Bridge geographical connector",
+        "Interactive location information panel with story events",
+        "Chapter-based journey timeline with animated progress",
+        "Searchable directory of all journey locations",
+        "Guided journey playback with pause and resume controls",
+        "Adjustable playback speed and time at each location",
+        "Automatic narration synchronized with journey playback",
+        "Pre-generated Hindi and Indian English voice narration",
+        "Narration transcripts and individual playback controls",
+        "Ambient Indian Tanpura background music",
+        "Audio volume controls and narration-aware music ducking",
+        "English and Hindi interface localization",
+        "Light and dark themes",
+        "Interactive map zoom, rotation, tilt, and reset controls",
+        "Responsive desktop and mobile interface",
+        "Keyboard navigation and reduced-motion support",
+        "Custom Om-inspired branding and animated introduction",
+    ],
+
+    media: {
+        type: "image",
+        src: "/projects/ramayan/ramayan.webp",
+        alt: "Ramayana interactive geographical journey map",
+    },
+
+    links: {
+        live: "https://ramayan-journey.vercel.app",
+    },
+
+    presentation: {
+        mode: "product",
+        variant: "interface",
+        emphasis: "interface",
+        density: "comfortable",
+    },
+
+    motion: {
+        entrance: "productReveal",
+        media: "mediaReveal",
+        hover: "mediaScale",
+        scroll: "softDepth",
+    },
+
+    status: "published",
+    order: 6,
+    featured: true,
+
+    content: {
+        context: true,
+        approach: true,
+        design: true,
+        engineering: true,
+        motion: true,
+        responsive: true,
+        showcase: true,
+        reflection: true,
+    },
+
+    story: {
+        context: {
+            statement:
+                "Exploring the Ramayana through geography, interactive storytelling, and motion.",
+
+            body: [
+                "Ramayana Journey Map is an interactive geographical experience that connects the events of the Ramayana with their present-day geographical references.",
+
+                "The experience brings together interactive mapping, animated journey routes, chronological storytelling, and natural voice narration to make the epic easier to explore place by place.",
+
+                "It covers 41 story locations across 13 chapters, including Shri Ram's journey, Hanuman's journey to Lanka, the return to Ayodhya, Sita's exile, and the legacy of Lava and Kusha.",
+            ],
+        },
+
+        approach: [
+            {
+                title: "Geographical storytelling",
+                body:
+                    "Structured the Ramayana into chronological chapters and geographical story locations, connecting each stop with its narrative context, present-day reference, and associated events.",
+            },
+            {
+                title: "Interactive mapping",
+                body:
+                    "Integrated MapLibre GL to create an interactive geographical experience with custom markers, dynamic camera transitions, and independently rendered journey paths.",
+            },
+            {
+                title: "Animated route visualization",
+                body:
+                    "Combined MapLibre route layers with a Three.js overlay to create animated journey trails, glowing particles, and synchronized location-to-location transitions.",
+            },
+            {
+                title: "Bilingual storytelling",
+                body:
+                    "Implemented English and Hindi content systems with localized location descriptions, chapter information, events, and narration scripts.",
+            },
+            {
+                title: "Natural voice narration",
+                body:
+                    "Created pre-generated Hindi and Indian English narration recordings for the journey locations and synchronized automatic playback with the active story location.",
+            },
+            {
+                title: "Geographical accuracy",
+                body:
+                    "Structured location records with present-day references and identification notes. Distinguished traditional associations and approximate regions from locations with identifiable geographical anchors, avoiding unsupported exact map points.",
+            },
+        ],
+
+        design: {
+            statement:
+                "An immersive geographical experience inspired by the visual language of an ancient epic.",
+
+            body:
+                "The interface combines an earthy forest-green foundation with warm gold accents, subtle atmospheric backgrounds, and carefully differentiated journey paths. The map remains the central visual element, while the location panel and timeline provide the narrative context without overwhelming the geographical experience. Custom Om-inspired branding introduces the journey.",
+        },
+
+        engineering: [
+            {
+                title: "React + Vite",
+                body:
+                    "Built the application using React 19, Vite 8, and JavaScript. Organized the experience into reusable components, custom hooks, geographical data modules, and localization systems.",
+            },
+            {
+                title: "MapLibre GL JS",
+                body:
+                    "Implemented the interactive map, geographical camera navigation, custom location markers, map styling, route GeoJSON layers, and responsive map controls.",
+            },
+            {
+                title: "Three.js visualization",
+                body:
+                    "Developed a transparent WebGL overlay aligned with MapLibre's coordinate projection. Used dynamic geometries, particle meshes, glow effects, and animated trails to visualize journey progression.",
+            },
+            {
+                title: "Route geometry system",
+                body:
+                    "Developed reusable geographical calculations and route generation utilities to connect identifiable journey locations and render different narrative paths.",
+            },
+            {
+                title: "Structured journey data",
+                body:
+                    "Separated location records, chapter definitions, route groups, journey legs, and geographical features into dedicated data modules for maintainability.",
+            },
+            {
+                title: "Motion interactions",
+                body:
+                    "Implemented animated interface entrances, location transitions, timeline progress, and responsive dialog interactions using Motion.",
+            },
+            {
+                title: "Audio and narration system",
+                body:
+                    "Built reusable audio hooks for narration and ambient music, including playback controls, audio progress synchronization, pause and resume behavior, and narration-aware background music volume.",
+            },
+            {
+                title: "Localization architecture",
+                body:
+                    "Created a bilingual content system that switches between English and Hindi, keeping location data, chapter content, and interface labels synchronized.",
+            },
+            {
+                title: "Tailwind CSS 4",
+                body:
+                    "Used Tailwind CSS 4 with the Vite integration alongside the application's existing custom styling and responsive design system.",
+            },
+        ],
+
+        motion: {
+            statement:
+                "Motion connects geographical exploration with the progression of the story.",
+
+            body:
+                "The experience combines distance-aware MapLibre camera flights with Three.js-powered animated particles and route trails. As the active location changes, the camera transitions to the next geographical anchor while the journey timeline and story panel update. Motion handles interface reveals, location transitions, and dialog animations. Narration progress can also drive the journey animation, ensuring that story playback and geographical movement remain synchronized.",
+        },
+
+        responsive: {
+            desktop:
+                "Provides an immersive map-first experience with a geographical map, location information panel, chapter timeline, map controls, and journey settings.",
+
+            tablet:
+                "Adapts the map workspace, information panel, timeline, and control positioning to smaller viewports while maintaining the interactive geographical experience.",
+
+            mobile:
+                "Uses a compact map interface with an expandable location panel, mobile-friendly navigation, responsive journey timeline, and touch-accessible map controls.",
+        },
+
+        showcase: [
+            {
+                type: "image",
+                src: "/projects/ramayan/ramayan.webp",
+                alt: "Ramayana Journey Map complete interactive interface",
+                caption:
+                    "Ramayana Journey Map — an interactive geographical storytelling experience.",
+            },
+           
+        ],
+
+        reflection: {
+            statement:
+                "Connecting an ancient epic with modern geographical visualization and interactive storytelling.",
+
+            worked: [
+                "Combined MapLibre GL and Three.js into a synchronized geographical visualization.",
+                "Organized 41 story locations into 13 chronological chapters.",
+                "Developed multiple independently styled narrative journey paths.",
+                "Implemented animated map transitions and geographical route particles.",
+                "Created bilingual English and Hindi storytelling.",
+                "Integrated pre-generated natural voice narration and ambient music.",
+                "Structured geographical records with identification and confidence notes.",
+                "Built reusable React components and dedicated custom hooks.",
+                "Implemented responsive layouts and reduced-motion support.",
+            ],
+
+            improve:
+                "Future improvements could include a dedicated geographical research and source methodology section, expanded accessibility for map-based navigation, further route geometry validation, broader automated integration testing, and additional regional language narration.",
+        },
+    },
+}
+
 ];
