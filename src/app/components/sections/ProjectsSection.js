@@ -113,20 +113,6 @@ export default function Projects() {
             INITIAL_PROJECT_COUNT
         );
 
-    /*
-     * Lenis 1.3.26 debounces its automatic ResizeObserver measurement.
-     * When this list grows or a category changes, refresh the scroll limit
-     * immediately after React commits the new layout. This keeps wheel input
-     * from being clamped to the previous document height at the old bottom.
-     */
-    useLayoutEffect(() => {
-        const lenis = window.lenis;
-
-        if (typeof lenis?.resize === "function") {
-            lenis.resize();
-        }
-    }, [activeCategory, showAllProjects]);
-
     /* --------------------------------------------------------------------------
        CATEGORY CHANGE
 
@@ -290,6 +276,20 @@ function ProjectList({
     hasHidden,
     onShowMore,
 }) {
+    /*
+     * Lenis 1.3.26 debounces its automatic ResizeObserver measurement.
+     * Refresh its document limit after this list commits a new project count.
+     * Keeping this effect inside the list also handles AnimatePresence's
+     * delayed mount when a category changes.
+     */
+    useLayoutEffect(() => {
+        const lenis = window.lenis;
+
+        if (typeof lenis?.resize === "function") {
+            lenis.resize();
+        }
+    }, [projects.length]);
+
     if (projects.length === 0) {
         return (
             <div className="py-16 text-center">
