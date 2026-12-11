@@ -1255,7 +1255,7 @@ export const projects = [
     },
 
     links: {
-        live: "https://develop-dmmbdle3c-vishal-kumar-choudharys-projects.vercel.app/#home",
+        live: "https://modern-develop-me.vercel.app",
         github: "https://github.com/VishalChoudhary01/Develop-Me",
         figma: "https://www.figma.com/design/YqKvEpy8qVD9uYgaXKhwVa/Portfolio--Copy-?node-id=73-446&t=6QtX70n9MVcfQXOM-1",
     },
