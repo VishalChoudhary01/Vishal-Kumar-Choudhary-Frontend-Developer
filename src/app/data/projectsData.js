@@ -283,7 +283,7 @@ export const projects = [
     },
     {
         type: "image",
-        src: "/projects/classfuse/gallery/preserve_Component_history_saved.webp",
+        src: "/projects/classfuse/gallery/Preserve_Component_history_saved.webp",
         alt: "ClassFuse workspace showing a previously formatted React component preserved in saved formatting history.",
         caption:
             "Saved history — keeping previous formatting sessions accessible for later reference.",
