@@ -106,12 +106,13 @@ export default function Projects() {
     const hasHiddenProjects =
         filteredProjects.length > INITIAL_PROJECT_COUNT;
 
-    const visibleProjects = showAllProjects
-        ? filteredProjects
-        : filteredProjects.slice(
-            0,
-            INITIAL_PROJECT_COUNT
-        );
+    const visibleProjects = useMemo(
+        () =>
+            showAllProjects
+                ? filteredProjects
+                : filteredProjects.slice(0, INITIAL_PROJECT_COUNT),
+        [filteredProjects, showAllProjects],
+    );
 
     /* --------------------------------------------------------------------------
        CATEGORY CHANGE
@@ -278,9 +279,9 @@ function ProjectList({
 }) {
     /*
      * Lenis 1.3.26 debounces its automatic ResizeObserver measurement.
-     * Refresh its document limit after this list commits a new project count.
+     * Refresh its document limit after this list commits a new collection.
      * Keeping this effect inside the list also handles AnimatePresence's
-     * delayed mount when a category changes.
+     * delayed mount when a category changes, including same-sized categories.
      */
     useLayoutEffect(() => {
         const lenis = window.lenis;
@@ -288,7 +289,7 @@ function ProjectList({
         if (typeof lenis?.resize === "function") {
             lenis.resize();
         }
-    }, [projects.length]);
+    }, [projects]);
 
     if (projects.length === 0) {
         return (

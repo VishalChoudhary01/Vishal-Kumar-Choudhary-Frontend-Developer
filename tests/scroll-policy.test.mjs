@@ -50,5 +50,5 @@ test("project list changes immediately refresh Lenis scroll dimensions", async (
   assert.match(projectList, /useLayoutEffect/);
   assert.ok(projectList.includes("const lenis = window.lenis;"));
   assert.ok(projectList.includes("lenis.resize();"));
-  assert.ok(projectList.includes("}, [projects.length]);"));
+  assert.ok(projectList.includes("}, [projects]);"));
 });
