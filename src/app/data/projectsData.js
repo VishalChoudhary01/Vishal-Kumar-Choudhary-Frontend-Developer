@@ -1053,8 +1053,8 @@ export const projects = [
         },
 
         links: {
-            live: "https://trailor-trade.vercel.app",
-            github: "https://github.com/VishalChoudhary01/Trailor-Trade-",
+            live: "https://trailor-ride.vercel.app/",
+            github: "https://github.com/VishalChoudhary01/Trailor_Ride",
             figma: "https://www.figma.com/design/Z3IQPsEokQ9c2ho1n1wDTC/NextJS-Assignment--Part-1--by-webbywolf--Community---Copy-?node-id=31-6&t=CpdVgMzHMfwUGzZB-1",
         },
 
