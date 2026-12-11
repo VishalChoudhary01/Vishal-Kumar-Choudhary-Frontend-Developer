@@ -1430,8 +1430,8 @@ export const projects = [
 {
     id: "ramayana-journey",
     number: "06",
-    name: "RAMAYANA JOURNEY MAP",
-    slug: "ramayana-journey-map",
+    name: "Ramayana Journey Map",
+    slug: "ramayana-journey",
     category: "interactive-experience",
     categoryLabel: "Interactive Map Experience",
 
