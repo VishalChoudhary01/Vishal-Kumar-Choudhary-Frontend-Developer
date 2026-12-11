@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useLayoutEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 
 import SectionHeading from "@/app/components/common/SectionHeading";
@@ -112,6 +112,20 @@ export default function Projects() {
             0,
             INITIAL_PROJECT_COUNT
         );
+
+    /*
+     * Lenis 1.3.26 debounces its automatic ResizeObserver measurement.
+     * When this list grows or a category changes, refresh the scroll limit
+     * immediately after React commits the new layout. This keeps wheel input
+     * from being clamped to the previous document height at the old bottom.
+     */
+    useLayoutEffect(() => {
+        const lenis = window.lenis;
+
+        if (typeof lenis?.resize === "function") {
+            lenis.resize();
+        }
+    }, [activeCategory, showAllProjects]);
 
     /* --------------------------------------------------------------------------
        CATEGORY CHANGE

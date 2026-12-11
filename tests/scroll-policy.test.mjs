@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import test from "node:test";
 
 import { shouldUseLenis } from "../src/app/lib/lenis/scroll-policy.mjs";
@@ -36,4 +37,16 @@ test("route matching does not disable Lenis for unrelated public paths", () => {
   assert.equal(shouldUseLenis("admin/labs/sources"), false);
   assert.equal(shouldUseLenis(""), false);
   assert.equal(shouldUseLenis(null), false);
+});
+
+test("project list changes immediately refresh Lenis scroll dimensions", async () => {
+  const source = await readFile(
+    new URL("../src/app/components/sections/ProjectsSection.js", import.meta.url),
+    "utf8",
+  );
+
+  assert.match(source, /useLayoutEffect/);
+  assert.match(source, /const lenis = window\\.lenis/);
+  assert.match(source, /lenis\\.resize\\(\\)/);
+  assert.match(source, /\\[activeCategory, showAllProjects\\]/);
 });
