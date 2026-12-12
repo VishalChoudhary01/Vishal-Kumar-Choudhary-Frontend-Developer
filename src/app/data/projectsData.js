@@ -1678,6 +1678,261 @@ export const projects = [
                 "Future improvements could include a dedicated geographical research and source methodology section, expanded accessibility for map-based navigation, further route geometry validation, broader automated integration testing, and additional regional language narration.",
         },
     },
+},
+{
+    id: "crypto-tracker",
+    number: "07",
+    name: "Crypto Tracker",
+    slug: "crypto-tracker",
+    category: "product",
+    categoryLabel: "Web App",
+
+    description:
+        "A cryptocurrency dashboard for tracking market prices, exploring trending assets, managing watchlists, and analyzing historical performance.",
+
+    role: "Frontend Developer",
+    year: "2025",
+
+    technologies: [
+        "React 19",
+        "Vite 6",
+        "JavaScript",
+        "Tailwind CSS 4",
+        "Redux Toolkit",
+        "RTK Query",
+        "React Router 7",
+        "Motion",
+        "Recharts",
+        "Lenis",
+        "CoinGecko API",
+        "Lucide React",
+        "Animateicons",
+    ],
+
+    contribution:
+        "Built a responsive cryptocurrency dashboard with React, Redux Toolkit, and CoinGecko API. Developed market discovery, trending assets, interactive charts, and persistent watchlists with a focus on usability, visual consistency, and responsive design.",
+
+    features: [
+        "CoinGecko-powered cryptocurrency market data",
+        "Market table with prices, rankings, volume, market capitalization, and 24-hour changes",
+        "Pagination with 10, 20, 50, and 100 assets per page",
+        "Sorting by market capitalization and trading volume",
+        "Debounced cryptocurrency search with keyboard-accessible suggestions",
+        "Trending asset discovery powered by CoinGecko",
+        "Currency selection: INR, USD, EUR, and GBP",
+        "Detailed cryptocurrency information modal",
+        "Interactive charts for price, market capitalization, and trading volume",
+        "Historical chart ranges from 24 hours to one year",
+        "Personal watchlist with add and remove interactions",
+        "Watchlist persistence through browser local storage",
+        "Market quote refresh for saved assets",
+        "Watchlist sorting by price, volume, performance, rank, and name",
+        "Custom dropdowns, search suggestions, and toast notifications",
+        "Theme-aware light and dark interfaces",
+        "Custom animated branding and favicon",
+        "Responsive market tables, trending cards, and mobile watchlists",
+        "Branded three-ring loader with loading and error states",
+        "Smooth scrolling and restrained interface animations",
+        "Configurable API retries and request caching",
+    ],
+
+    media: {
+        type: "image",
+        src: "/projects/crypto-tracker/crypto-tracker.webp",
+        alt: "CryptoTracker dashboard displaying cryptocurrency prices, rankings, and market trends",
+    },
+
+    links: {
+        live: "https://crypto-currency-trackers.vercel.app",
+        github: "https://github.com/VishalChoudhary01/Crypto-Tracker",
+    },
+
+    presentation: {
+        mode: "product",
+        variant: "interface",
+        emphasis: "interface",
+        density: "comfortable",
+    },
+
+    motion: {
+        entrance: "productReveal",
+        media: "mediaReveal",
+        hover: "mediaScale",
+        scroll: "softDepth",
+    },
+
+    status: "published",
+    order: 7,
+    featured: true,
+
+    content: {
+        context: true,
+        approach: true,
+        design: true,
+        engineering: true,
+        motion: true,
+        responsive: true,
+        showcase: true,
+        reflection: true,
+    },
+
+    story: {
+        context: {
+            statement: "Explore crypto markets with clarity.",
+
+            body: [
+                "Tracking cryptocurrency prices, trends, and performance across multiple sources can make market research difficult.",
+
+                "CryptoTracker brings market data, trending assets, historical charts, and personal watchlists into one responsive dashboard.",
+
+                "INR is the default display currency, with support for USD, EUR, and GBP.",
+            ],
+        },
+
+        approach: [
+            {
+                title: "Market overview",
+                body:
+                    "Present asset prices, rankings, trading volume, market capitalization, and daily performance in one view.",
+            },
+            {
+                title: "Smart search",
+                body:
+                    "Find cryptocurrencies through debounced search and keyboard-accessible suggestions.",
+            },
+            {
+                title: "Trending assets",
+                body:
+                    "Combine CoinGecko trending results with market quotes for quick asset discovery.",
+            },
+            {
+                title: "Personal watchlist",
+                body:
+                    "Save assets, refresh their market quotes, and sort them using multiple market metrics.",
+            },
+            {
+                title: "Historical insights",
+                body:
+                    "Explore price, market capitalization, and trading volume through interactive charts.",
+            },
+            {
+                title: "Reliable data",
+                body:
+                    "Use API caching, configurable retries, and clear loading and error states.",
+            },
+        ],
+
+        design: {
+            statement: "A focused dashboard for market insights.",
+
+            body:
+                "Built around Sumi charcoal, Celadon accents, and balanced contrast. Distinct light and dark themes, restrained translucent surfaces, clear financial typography, and consistent spacing keep market data at the center of the experience.",
+        },
+
+        engineering: [
+            {
+                title: "React architecture",
+                body:
+                    "Structured the React 19 and Vite application into reusable pages, components, and shared interface systems.",
+            },
+            {
+                title: "CoinGecko integration",
+                body:
+                    "Connected market, trending, search, asset detail, and historical chart endpoints.",
+            },
+            {
+                title: "State and data management",
+                body:
+                    "Used Redux Toolkit and RTK Query for shared state, API caching, loading states, and retry handling.",
+            },
+            {
+                title: "Persistent watchlist",
+                body:
+                    "Implemented local storage persistence, duplicate protection, quote updates, and flexible sorting.",
+            },
+            {
+                title: "Data visualization",
+                body:
+                    "Built responsive Recharts visualizations for prices, market capitalization, and trading volume.",
+            },
+            {
+                title: "Reusable UI components",
+                body:
+                    "Created custom dropdowns, search suggestions, toast notifications, loaders, and shared controls.",
+            },
+            {
+                title: "Motion and interactions",
+                body:
+                    "Integrated Motion for transitions, interaction feedback, and branded animations, with reduced-motion support.",
+            },
+            {
+                title: "Smooth scrolling",
+                body:
+                    "Integrated Lenis for smooth page scrolling while respecting native interactions and reduced-motion preferences.",
+            },
+            {
+                title: "Responsive styling",
+                body:
+                    "Combined Tailwind CSS 4 and custom design tokens for consistent layouts and theme-aware styling.",
+            },
+        ],
+
+        motion: {
+            statement: "Subtle motion. Clearer interactions.",
+
+            body:
+                "Motion enhances navigation, search, table interactions, notifications, and detail transitions. A branded three-ring loader adds visual identity, while reduced-motion preferences keep interactions accessible.",
+        },
+
+        responsive: {
+            desktop:
+                "Detailed market tables, discovery controls, trending cards, and interactive historical charts.",
+
+            tablet:
+                "Adapted navigation, controls, spacing, and charts for balanced layouts.",
+
+            mobile:
+                "Compact navigation, responsive trending cards, and dedicated watchlist layouts. Tables retain their information through controlled horizontal scrolling where needed.",
+        },
+
+        showcase: [
+            {
+                type: "image",
+                src: "/projects/crypto-tracker/gallery/historical-data.webp",
+                alt: "Historical cryptocurrency price chart showing market performance over a selected time range",
+                caption: "Historical market insights",
+            },
+            {
+                type: "image",
+                src: "/projects/crypto-tracker/gallery/trending.webp",
+                alt: "Trending cryptocurrency assets with current prices, rankings, and market changes",
+                caption: "Discover trending assets",
+            },
+            {
+                type: "image",
+                src: "/projects/crypto-tracker/gallery/wishlist.webp",
+                alt: "Personal cryptocurrency watchlist displaying saved assets and their market prices",
+                caption: "Your personal watchlist",
+            },
+        ],
+
+        reflection: {
+            statement:
+                "Clear data matters as much as accurate data.",
+
+            worked: [
+                "Integrated multiple CoinGecko endpoints into one dashboard.",
+                "Built reusable market controls and accessible search.",
+                "Implemented persistent watchlists with flexible sorting.",
+                "Created interactive charts with multiple metrics and time ranges.",
+                "Established a consistent light and dark theme system.",
+                "Combined responsive layouts with accessible motion.",
+            ],
+
+            improve:
+                "Future iterations could introduce cloud-synced watchlists, price alerts, additional market indicators, expanded analytics, automated testing, and more resilient API rate-limit handling.",
+        },
+    },
 }
 
 ];
