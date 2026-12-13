@@ -764,7 +764,7 @@ export const projects = [
 
                 {
                     type: "image",
-                    src: "/projects/systemcanvas/gallery/export conditional css tailwind css conditional dark.webp",
+                    src: "/projects/systemcanvas/gallery/export_conditioal_conditional_dark.webp",
                     alt: "System Canvas export panel showing Tailwind CSS v4 options and generated design tokens alongside the theme workspace.",
                     caption:
                         "Configure export options and generate theme-aware CSS variables and design tokens for your project.",
@@ -799,7 +799,7 @@ export const projects = [
         },
     },
 
-    {
+ {
         id: "nextjs-master",
         number: "04",
         name: "Next.js Master",
@@ -1009,7 +1009,7 @@ export const projects = [
                     "Further improvements would depend on the application's actual product requirements, particularly around expanding reusable patterns and documenting the component and state architecture as the project grows.",
             },
         },
-    },
+ },
     {
         id: "trailorride",
         number: "04",
@@ -2035,7 +2035,7 @@ export const projects = [
         showcase: [
             {
                 type: "image",
-                src: "/projects/luma-field-spotlight/dark-reveal-spot.webp",
+                src: "/projects/luma-field-spotlight/gallery/spotlight.webp",
                 alt: "Luma Field — an interactive study in light and shadow.",
                 caption: "An interactive study in light.",
             },
