@@ -13,7 +13,7 @@ export const projects = [
     description:
         "A component-first Tailwind CSS formatter that transforms complete React components into cleaner, consistently formatted code while preserving their original functionality.",
 
-    role: "Frontend Developer",
+    role: "Full-stack Developer",
 
     year: "2026",
 
@@ -764,7 +764,7 @@ export const projects = [
 
                 {
                     type: "image",
-                    src: "/projects/systemcanvas/gallery/export conditioal css tailwind css conditial dark.webp",
+                    src: "/projects/systemcanvas/gallery/export conditional css tailwind css conditional dark.webp",
                     alt: "System Canvas export panel showing Tailwind CSS v4 options and generated design tokens alongside the theme workspace.",
                     caption:
                         "Configure export options and generate theme-aware CSS variables and design tokens for your project.",
@@ -810,7 +810,7 @@ export const projects = [
         description:
             "A Next.js frontend project built around reusable UI patterns, responsive layouts, centralized state, and polished interface interactions.",
 
-        role: "Frontend Developer",
+        role: "Package Developer",
 
         year: "2026",
 
@@ -848,7 +848,7 @@ export const projects = [
 
         links: {
             live: "https://next-js-master-jet.vercel.app/",
-            
+            github: "https://github.com/VishalChoudhary01/NextJS-Master-Setup",
         },
 
         presentation: {
@@ -1931,6 +1931,120 @@ export const projects = [
 
             improve:
                 "Future iterations could introduce cloud-synced watchlists, price alerts, additional market indicators, expanded analytics, automated testing, and more resilient API rate-limit handling.",
+        },
+    },
+},
+{
+    id: "luma-field-spotlight",
+    number: "08",
+    name: "Luma Field",
+    slug: "luma-field",
+    category: "interactive-experience",
+    categoryLabel: "Interactive Experience",
+
+    description:
+        "An interactive study in light, shadow, and motion.",
+
+    role: "Frontend Developer",
+    year: "2026",
+
+    technologies: [
+        "React",
+        "Vite",
+        "JavaScript",
+        "Tailwind CSS 4",
+        "Motion",
+        "Three.js",
+        "Lenis",
+    ],
+
+    contribution:
+        "A cursor-led visual experience where light reveals just enough to invite curiosity.",
+
+    features: [],
+
+    media: {
+        type: "image",
+        src: "/projects/luma-field-spotlight/dark-reveal-spot.webp",
+        alt: "Luma Field — an atmospheric dark visual experience illuminated by a moving spotlight.",
+    },
+
+    links: {
+        live: "https://luma-field-spotlight.vercel.app",
+        github:
+            "https://github.com/VishalChoudhary01/Luma-Field-Spotlight",
+    },
+
+    presentation: {
+        mode: "product",
+        variant: "interface",
+        emphasis: "interface",
+        density: "comfortable",
+    },
+
+    motion: {
+        entrance: "productReveal",
+        media: "mediaReveal",
+        hover: "mediaScale",
+        scroll: "softDepth",
+    },
+
+    status: "published",
+    order: 8,
+    featured: true,
+
+    content: {
+        context: false,
+        approach: false,
+        design: false,
+        engineering: false,
+        motion: true,
+        responsive: false,
+        showcase: true,
+        reflection: false,
+    },
+
+    story: {
+        context: {
+            statement: "",
+            body: [],
+        },
+
+        approach: [],
+
+        design: {
+            statement: "",
+            body: "",
+        },
+
+        engineering: [],
+
+        motion: {
+            statement: "Light becomes the interaction.",
+
+            body:
+                "A continuously moving spotlight, responsive cursor movement, and subtle transitions create an experience shaped by light and shadow.",
+        },
+
+        responsive: {
+            desktop: "",
+            tablet: "",
+            mobile: "",
+        },
+
+        showcase: [
+            {
+                type: "image",
+                src: "/projects/luma-field-spotlight/dark-reveal-spot.webp",
+                alt: "Luma Field — an interactive study in light and shadow.",
+                caption: "An interactive study in light.",
+            },
+        ],
+
+        reflection: {
+            statement: "",
+            worked: [],
+            improve: "",
         },
     },
 }
