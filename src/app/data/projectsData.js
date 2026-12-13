@@ -17,19 +17,28 @@ export const projects = [
 
     year: "2026",
 
-    technologies: [
-        "Next.js",
-        "React",
-        "JavaScript",
-        "Tailwind CSS v4",
-        "Redux Toolkit",
-        "Motion",
-        "Lenis",
-        "next-themes",
-        "Prettier",
-        "Prettier Tailwind Plugin",
-        "React Icons",
-    ],
+   technologies: [
+  "Next.js",
+  "JavaScript",
+  "Tailwind CSS v4",
+  "Redux Toolkit",
+  "Motion",
+  "Lenis",
+  "Prettier",
+  "Prettier Tailwind Plugin",
+  "React Icons",
+  "Animate Icons",
+  "Auth.js / NextAuth",
+  "MongoDB",
+  "Argon2",
+  "Nodemailer",
+  "Monaco Editor",
+  "Matter.js",
+  "Babel Parser",
+  "clsx",
+  "tailwind-merge",
+],
+
 
     contribution:
         "Designed and developed ClassFuse from its product experience to its formatting workflow, building a complete developer tool with JSX/TSX parsing, Tailwind-aware class cleanup, a focused editor workspace, formatting history, and a responsive product landing page.",
