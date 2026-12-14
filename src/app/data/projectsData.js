@@ -2056,6 +2056,114 @@ export const projects = [
             improve: "",
         },
     },
+},
+{
+    id: "second-surface",
+    number: "09",
+    name: "Second Surface",
+    slug: "second-surface",
+    category: "interactive-experience",
+    categoryLabel: "Interactive Experience",
+
+    description:
+        "An atmospheric exploration of light, depth, and what may exist beyond a quiet surface.",
+
+    role: "Frontend Developer",
+    year: "2026",
+
+    technologies: [
+        "React",
+        "Vite",
+        "JavaScript",
+        "Tailwind CSS 4",
+        "Motion",
+        "Three.js",
+        "React Three Fiber",
+        "React Three Drei",
+        "Lenis",
+    ],
+
+    contribution:
+        "A canvas-led visual experience shaped by subtle movement, layered depth, and carefully timed transitions.",
+
+    features: [],
+
+    media: {
+        type: "image",
+        src: "/projects/second-surface/second-surface.webp",
+        alt: "Second Surface — an atmospheric monochrome canvas composition with a subtle sense of depth.",
+    },
+
+    links: {
+        live: "https://second-surface.vercel.app",
+            
+    },
+
+    presentation: {
+        mode: "product",
+        variant: "interface",
+        emphasis: "interface",
+        density: "comfortable",
+    },
+
+    motion: {
+        entrance: "productReveal",
+        media: "mediaReveal",
+        hover: "mediaScale",
+        scroll: "softDepth",
+    },
+
+    status: "published",
+    order: 9,
+    featured: true,
+
+    content: {
+        context: false,
+        approach: false,
+        design: false,
+        engineering: false,
+        motion: true,
+        responsive: false,
+        showcase: false,
+        reflection: false,
+    },
+
+    story: {
+        context: {
+            statement: "",
+            body: [],
+        },
+
+        approach: [],
+
+        design: {
+            statement: "",
+            body: "",
+        },
+
+        engineering: [],
+
+        motion: {
+            statement: "A quiet exchange of light and distance.",
+
+            body:
+                "Subtle movement, layered depth, and carefully timed transitions create a sense of presence without revealing everything at once. Light and distance shape the experience, inviting visitors to explore what lies beyond the surface.",
+        },
+
+        responsive: {
+            desktop: "",
+            tablet: "",
+            mobile: "",
+        },
+
+        showcase: [],
+
+        reflection: {
+            statement: "",
+            worked: [],
+            improve: "",
+        },
+    },
 }
 
 ];
