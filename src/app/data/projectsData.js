@@ -851,12 +851,12 @@ export const projects = [
 
         media: {
             type: "image",
-            src: "/projects/nextjs-master/nextjsmaster.webp",
+            src: "/projects/nextjs-master/nextjs-master-hero.webp",
             alt: "Next.js Master responsive web application interface",
         },
 
         links: {
-            live: "https://next-js-master-jet.vercel.app/",
+            live: "https://nextjs-master-setup.vercel.app",
             github: "https://github.com/VishalChoudhary01/NextJS-Master-Setup",
         },
 
@@ -993,13 +993,26 @@ export const projects = [
             showcase: [
                 {
                     type: "image",
-                    src: "/projects/nextjs-master/gallery/feature.webp",
-                    alt: "Next.js Master application overview",
+                    src: "/projects/nextjs-master/gallery/cli-command.webp",
+                    alt: "Next.js Master landing page showing the npx setup command and interactive project configuration terminal.",
                     caption:
-                        "Next.js Master — application overview.",
+                        "Start a project with the Next.js Master CLI and configure its foundation.",
                 },
-
+                {
+                    type: "image",
+                    src: "/projects/nextjs-master/gallery/feature.webp",
+                    alt: "Next.js Master capabilities section showing state and data options with Redux Toolkit, Zustand, and TanStack Query.",
+                    caption:
+                        "Compare state-management and server-data options for a generated Next.js project.",
+                },
                 
+                {
+                    type: "image",
+                    src: "/projects/nextjs-master/gallery/cli-live-command-video.webp",
+                    alt: "Next.js Master CLI demo page showing a recorded setup session with chapter navigation.",
+                    caption:
+                        "Follow a recorded CLI run from the initial command through project generation.",
+                },
             ],
 
             reflection: {
